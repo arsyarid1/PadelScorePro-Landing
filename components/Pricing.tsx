@@ -1,0 +1,1 @@
+// This component has been removed to match the requested 7-section landingPage schema.

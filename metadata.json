@@ -1,0 +1,8 @@
+{
+  "name": "PadelScore Pro Landing Page",
+  "description": "The ultimate score tracking and match management platform for Padel players, clubs, and organizers.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
